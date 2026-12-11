@@ -1,0 +1,23 @@
+PROJETO ÁGUA — SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: página principal
+- sobre.html: página institucional Sobre
+- politica-privacidade.html: política de privacidade
+- termos-de-uso.html: termos de uso
+- styles.css: estilos personalizados
+- assets/: imagens fornecidas
+
+Como visualizar:
+1. Extraia a pasta do ZIP.
+2. Abra index.html em um navegador.
+3. Para publicar, envie todos os arquivos e a pasta assets mantendo a estrutura.
+
+O site utiliza Bootstrap 5.3.3, Bootstrap Icons e Google Fonts via CDN; é necessária conexão com a internet para carregar esses recursos externos.
+
+Antes de publicar:
+- Confirme se o e-mail e telefone informados são os canais oficiais.
+- Revise a política de privacidade conforme hospedagem, cookies, analytics e ferramentas efetivamente instaladas.
+- Revise os textos legais com orientação jurídica.
+- Confirme se as imagens ilustrativas estão adequadas à atividade divulgada.
+- O botão de WhatsApp utiliza o número informado: +55 11 99480-7201.
